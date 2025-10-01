@@ -22,7 +22,7 @@ tags:
   ## Latest Finetuning
 ![image/png](https://cdn-uploads.huggingface.co/production/uploads/68c5d7248a0237bcabdce5cc/NoqOr0P2fMe5YabLO-02K.png)
 
-  ## HF Model Path: gccmorgoth/finsql-mlx-qwen3-4b-instruct-4bit
+  #### HF Model Path: [gccmorgoth/finsql-mlx-qwen3-4b-instruct-4bit](https://huggingface.co/gccmorgoth/finsql-mlx-qwen3-4b-instruct-4bit)
   ## Finetuning Details
   - **Method**: Direct Preference Optimization (DPO)
   - **Checkpoint**: Iteration 300
